@@ -53,55 +53,6 @@ Follow these steps to run the dashboard on your own machine.
 
 ---
 
-## ☁️ How to Upload this Project to GitHub
 
-Here is exactly how you can put this project on your GitHub profile:
 
-### Step 1: Create a New Repository on GitHub
-1. Go to your GitHub account on [github.com](https://github.com/new).
-2. Click the **+** (plus icon) in the top right corner and click **New repository**.
-3. Name your repository (e.g., `sentinel-ai-dashboard`).
-4. Give it an optional description.
-5. Leave it as "Public" or "Private".
-6. **Do NOT** check the boxes to add a README, `.gitignore`, or license just yet (we want an empty container).
-7. Click **Create repository**.
 
-### Step 2: Push your local code via Terminal
-You will need to open a Command Prompt, PowerShell, or the VS Code Terminal. Navigate to your project folder (`MAHE_PROJECT_FRONTEND - Copy/sentinel-ui`).
-
-Run the following commands in order:
-
-**Initialize the git folder (if not already initialized):**
-```bash
-git init
-```
-
-**Add all your files to the commit staging area:**
-```bash
-git add .
-```
-
-**Save/Commit these files:**
-```bash
-git commit -m "Initial commit: Sentinel AI Dashboard with Simulation Engine"
-```
-
-**Link your local project to your new GitHub Repository:**
-*(Replace `YOUR_USERNAME` and `YOUR_REPO_NAME` with the exact URL GitHub provides you on the empty repo page)*
-```bash
-git remote add origin https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
-```
-
-**Rename your default branch to main (Standard practice):**
-```bash
-git branch -M main
-```
-
-**Push your code up to GitHub:**
-```bash
-git push -u origin main
-```
-
-*(You may be prompted to log in to GitHub via a browser window at this stage. Proceed with login.)*
-
-Congratulations! If you refresh your GitHub page, your code will be uploaded and live.
